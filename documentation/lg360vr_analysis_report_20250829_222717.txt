@@ -1,0 +1,41 @@
+LG 360 VR Analysis Report
+========================
+Generated: Fri Aug 29 10:27:17 PM CEST 2025
+
+Device Information:
+- USB ID: 1004:6374 (LG Electronics, Inc. LGE Custom Human interface)
+- Bus: 001, Device: 005
+- Status: Connected and responding
+
+Key Findings:
+1. Device is recognized as HID (Human Interface Device)
+2. Two interrupt endpoints: 0x81 (IN) and 0x01 (OUT)
+3. Continuous sensor data stream on endpoint 0x81
+4. 31-byte packets containing IMU data (gyroscope + accelerometer)
+5. Device accepts commands on endpoint 0x01
+
+Sensor Data Format (preliminary analysis):
+- Byte 0: Report ID (always 0x05)
+- Bytes 1-2: Gyroscope X (int16, little-endian)
+- Bytes 3-4: Gyroscope Y (int16, little-endian)
+- Bytes 5-6: Gyroscope Z (int16, little-endian)
+- Bytes 7-8: Accelerometer X (int16, little-endian)
+- Bytes 9-10: Accelerometer Y (int16, little-endian)
+- Bytes 11-12: Accelerometer Z (int16, little-endian)
+- Bytes 13-30: Unknown data (possibly timestamps, temperature, etc.)
+
+Display Protocol:
+- Display protocol not yet fully understood
+- Device accepts commands but display activation unclear
+- May require specific initialization sequence
+- Possible USB video streaming or custom protocol
+
+Next Steps:
+1. Reverse engineer display initialization sequence
+2. Analyze unknown bytes in sensor packets
+3. Test with original LG G5 smartphone if available
+4. Implement full VR tracking using sensor data
+5. Develop display output capability
+
+Files Generated:
+- Analysis report: lg360vr_analysis_report_20250829_222717.txt

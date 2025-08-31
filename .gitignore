@@ -1,0 +1,400 @@
+# LG 360 VR Ubuntu Driver - .gitignore
+
+# =============================================================================
+# Compiled binaries and executables
+# =============================================================================
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.app
+
+# Compiled binaries in bin/ directory
+bin/*
+!bin/.gitkeep
+
+# Object files and libraries
+src/userspace/obj/
+src/userspace/bin/
+*.obj
+*.lib
+*.exp
+*.pdb
+
+# =============================================================================
+# Build systems and temporary files
+# =============================================================================
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+CMakeConfigureLog.yaml
+_deps/
+
+# Autotools
+.deps/
+.libs/
+*.la
+*.lo
+Makefile.in
+aclocal.m4
+autom4te.cache/
+config.guess
+config.h
+config.h.in
+config.log
+config.status
+config.sub
+configure
+depcomp
+install-sh
+ltmain.sh
+missing
+stamp-h1
+
+# Meson
+builddir/
+.mesonbuild/
+
+# =============================================================================
+# Development environments and editors
+# =============================================================================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# CLion
+.idea/
+cmake-build-*/
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# =============================================================================
+# Operating system files
+# =============================================================================
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# =============================================================================
+# Project-specific files
+# =============================================================================
+# Downloaded videos and temporary media
+/tmp/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.m4v
+downloads/
+/tmp/lg360vr_videos/
+
+# Log files and debug output
+*.log
+*.out
+*.err
+debug.txt
+analysis_report_*.txt
+wireshark_*.pcap
+usb_capture_*.txt
+
+# Configuration and cache files
+.cache/
+*.conf
+*.ini
+config.json
+settings.json
+
+# Backup files
+*.bak
+*.backup
+*.orig
+*~
+
+# =============================================================================
+# Security and sensitive data
+# =============================================================================
+# API keys and credentials
+.env
+.env.local
+.env.*.local
+secrets.txt
+api_keys.txt
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+known_hosts
+
+# =============================================================================
+# Dependencies and external libraries
+# =============================================================================
+# Node.js (if any web components added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =============================================================================
+# Documentation and generated files
+# =============================================================================
+# Doxygen
+html/
+latex/
+man/
+rtf/
+xml/
+
+# Sphinx
+docs/_build/
+docs/build/
+
+# =============================================================================
+# Testing and coverage
+# =============================================================================
+# Test results
+test_results/
+*.gcov
+*.gcda
+*.gcno
+coverage.info
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Valgrind
+*.valgrind
+vgcore.*
+
+# =============================================================================
+# Packaging and distribution
+# =============================================================================
+# Debian packaging
+debian/files
+debian/*.log
+debian/*.substvars
+debian/tmp/
+*.deb
+*.ddeb
+*.dsc
+*.tar.xz
+*.tar.gz
+*.changes
+*.buildinfo
+
+# RPM packaging
+*.rpm
+*.srpm
+RPMS/
+SRPMS/
+BUILD/
+BUILDROOT/
+SOURCES/
+SPECS/
+
+# Snap packaging
+*.snap
+parts/
+prime/
+stage/
+*.snapcraft
+
+# =============================================================================
+# Hardware and device-specific
+# =============================================================================
+# USB captures and device logs
+usb_*.log
+device_*.log
+hid_*.log
+*.pcap
+*.pcapng
+
+# Firmware files (if any)
+*.bin
+*.hex
+*.fw
+firmware/
+
+# =============================================================================
+# Temporary and runtime files
+# =============================================================================
+# Process IDs
+*.pid
+
+# Sockets
+*.sock
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+
+# Core dumps
+core
+core.*
+vgcore.*
+
+# =============================================================================
+# Archive files
+# =============================================================================
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.bz2
+*.xz
+
+# =============================================================================
+# Keep these files
+# =============================================================================
+# Keep empty directories
+!.gitkeep
+
+# Keep important documentation
+!README.md
+!LICENSE
+!CHANGELOG.md
+!CONTRIBUTING.md
+
+# Keep example configurations (without sensitive data)
+!config.example.json
+!settings.example.ini
+
+# Keep build scripts
+!Makefile.example
+!CMakeLists.txt
+!meson.build
+
+# =============================================================================
+# Project-specific exceptions
+# =============================================================================
+# Keep OpenHMD and SteamVR-OpenHMD as submodules (if configured)
+# These should be handled by .gitmodules if they're submodules
+
+# Keep essential scripts
+!scripts/*.sh
+!tools/*.py
+
+# Keep source code
+!src/**/*.c
+!src/**/*.h
+!src/**/Makefile
+
+# Keep documentation
+!documentation/*.md
+!docs/*.md
